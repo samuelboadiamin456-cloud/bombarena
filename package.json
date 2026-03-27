@@ -4,6 +4,7 @@
   "description": "An HTML5 multiplayer arena combat game.",
   "main": "game.js",
   "scripts": {
+    "start": "node server/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
